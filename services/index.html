@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - ritplpro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Status Indicator -->
+    <div class="status-indicator"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="/" class="logo">
+                <img src="/images/ritplpro.png" alt="RITPLPRO" width="90" height="80">
+            </a>
+
+            <nav>
+                <div class="nav-overlay" id="navOverlay"></div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="/" class="active">Home</a></li>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/services/">Services</a></li>
+                    <li><a href="/blogs/">Blogs</a></li>
+                    <li><a href="/plans/">Plans</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="theme-toggle-container">
+                    <button class="theme-btn" id="themeBtn">
+                        <i class="fas fa-sun theme-icon sun-icon"></i>
+                        <i class="fas fa-moon theme-icon moon-icon"></i>
+                    </button>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Services Section -->
+    <section class="section" id="services" style="padding-top: 100px;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>We offer a comprehensive range of technology services to help your business thrive in the digital
+                    age.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Custom websites and web applications built with modern technologies to ensure performance,
+                        security, and scalability for your business needs.</p>
+                    <a href="/services/web-development/" class="service-link">Learn More <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile App Development</h3>
+                    <p>Native and cross-platform mobile applications for iOS and Android that deliver exceptional user
+                        experiences and drive engagement.</p>
+                    <a href="/services/mobile-app-developement/" class="service-link">Learn More <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend Development</h3>
+                    <p>Robust server-side architecture and APIs built for scalability, security, and seamless frontend
+                        integration.</p>
+                    <a href="/services/backend-development/" class="service-link">Learn More <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Custom, responsive websites built with modern technologies for optimal performance across all
+                        devices.</p>
+                    <a href="/services/responsive-design/" class="service-link">Learn More <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Beautiful, intuitive interfaces designed to enhance user experience and drive engagement across
+                        all platforms.</p>
+                    <a href="/services/uiux-design/" class="service-link">Learn More <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Data Analytics</h3>
+                    <p>Turn your data into actionable insights with our advanced analytics and visualization tools that
+                        drive informed decisions.</p>
+                    <a href="/services/data-analytics/" class="service-link">Learn More <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section" style="padding-top: 100px;">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Us</h2>
+                <p>We are a team of passionate technologists dedicated to delivering exceptional solutions that drive
+                    business growth and digital transformation.</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="/images/about_01.jpg" alt="Our Team">
+                </div>
+
+                <div class="about-text">
+                    <!-- <h3>We Craft Innovative Digital Solutions</h3> -->
+                    <p><span class="company-name">Reversion Information Technology Private Limited (RITPL)</span> –
+                        proudly
+                        known as <span class="company-name">ritplpro</span>. We're not just a tech company; we're your
+                        innovation partner. For over 5 years, we've been helping businesses of all sizes unlock their
+                        potential through next-gen software development, powerful AI solutions, and seamless digital
+                        transformation.</p>
+
+                    <p>At RITPL, we believe technology should do more than just work – it should inspire, engage, and
+                        empower. That's why our team of passionate experts blends deep technical expertise with creative
+                        thinking to deliver solutions that are:</p>
+
+                    <div class="solution-points">
+                        <div class="point">
+                            <div class="point-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="point-text">Smart – built on the latest technologies</div>
+                        </div>
+                        <div class="point">
+                            <div class="point-icon">
+                                <i class="fas fa-swatchbook"></i>
+                            </div>
+                            <div class="point-text">Simple – easy to use, scalable, and efficient</div>
+                        </div>
+                        <div class="point">
+                            <div class="point-icon">
+                                <i class="fas fa-paint-brush"></i>
+                            </div>
+                            <div class="point-text">Stunning – designed with user experience at the core</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="mission-vision-content">
+                <div class="mission-box">
+                    <h3><i class="fas fa-bullseye"></i> Our Mission</h3>
+                    <p>To redefine what's possible with technology and drive meaningful impact for businesses worldwide.
+                    </p>
+                </div>
+
+                <div class="vision-box">
+                    <h3><i class="fas fa-lightbulb"></i> Our Vision</h3>
+                    <p>To be the trusted global leader in innovation, where businesses turn ideas into reality with
+                        confidence.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="cta-content">
+                <p class="cta-text">We're driven by one goal: your success. Our approach is not transactional but
+                    transformational – we grow together with our clients, building trust, innovation, and long-lasting
+                    partnerships.</p>
+
+                <a href="/work/" class="btn work-btn">
+                    <i class="fas fa-globe"></i> View Our Work
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="header">
+            <h1>Our Achievements</h1>
+            <p>Discover our journey through numbers that showcase our growth and impact</p>
+        </div>
+
+        <div class="stats-bg-elements">
+            <div class="stats-bg-element"
+                style="width: 400px; height: 400px; top: -100px; left: -100px; animation-delay: 0s;"></div>
+            <div class="stats-bg-element"
+                style="width: 300px; height: 300px; bottom: -50px; right: -50px; animation-delay: 3s;"></div>
+            <div class="stats-bg-element"
+                style="width: 200px; height: 200px; top: 30%; right: 10%; animation-delay: 6s;">
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="stat-number" id="projectCount">0</div>
+                    <div class="stat-text">Projects Completed</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number" id="clientCount">0</div>
+                    <div class="stat-text">Happy Clients</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="stat-number" id="teamCount">0</div>
+                    <div class="stat-text">Expert Team Members</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-number" id="awardCount">0</div>
+                    <div class="stat-text">Awards Won</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section team-section" id="team" style="padding-top: 100px;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Expert Team</h2>
+                <p>Meet the talented individuals who make our innovative solutions possible with their expertise and
+                    dedication.</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-img">
+                        <img src="/images/team-mahesh.jpg" alt="Mahesh">
+                    </div>
+                    <div class="team-info">
+                        <h3>Mahesh</h3>
+                        <p>Mobile App Developer</p>
+                        <div class="team-social">
+                            <a href="#" class="fb-link" data-tooltip="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="tw-link" data-tooltip="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="gh-link" data-tooltip="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" class="li-link" data-tooltip="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                        <p class="team-desc">Creative designer focused on creating intuitive and beautiful user
+                            experiences.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-img">
+                        <img src="/images/team-pranay.jpg" alt="Pranay">
+                    </div>
+                    <div class="team-info">
+                        <h3>Pranay</h3>
+                        <p>Mern Stack</p>
+                        <div class="team-social">
+                            <a href="#" class="fb-link" data-tooltip="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="tw-link" data-tooltip="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="gh-link" data-tooltip="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" class="li-link" data-tooltip="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                        <p class="team-desc">Visionary leader with 8+ years of experience in technology and business
+                            strategy.</p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-img">
+                        <img src="/images/team-yogesh.jpg" alt="Yogesh">
+                    </div>
+                    <div class="team-info">
+                        <h3>Yogesh</h3>
+                        <p>Java Full Stack Developer</p>
+                        <div class="team-social">
+                            <a href="#" class="fb-link" data-tooltip="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="tw-link" data-tooltip="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="gh-link" data-tooltip="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" class="li-link" data-tooltip="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                        <p class="team-desc">Full-stack developer with expertise in modern web technologies and
+                            frameworks.
+                        </p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-img">
+                        <img src="/images/team-brijesh.jpg" alt="Brijesh">
+                    </div>
+                    <div class="team-info">
+                        <h3>Brijesh</h3>
+                        <p>Backend Developer </p>
+                        <div class="team-social">
+                            <a href="#" class="fb-link" data-tooltip="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="tw-link" data-tooltip="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="gh-link" data-tooltip="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" class="li-link" data-tooltip="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                        <p class="team-desc">Technology expert specializing in Php, Node js developer.</p>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="section" id="blog" style="padding-top: 100px;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Latest Blog Posts</h2>
+                <p>Stay updated with the latest trends, insights, and best practices in technology and digital
+                    transformation.</p>
+            </div>
+
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="/images/ai.jpg" alt="AI Trends">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar-alt"></i> June 15, 2023</span>
+                            <span><i class="far fa-comments"></i> 12 Comments</span>
+                        </div>
+                        <h3>The Future of AI in Business: Trends to Watch in 2023</h3>
+                        <p>Explore how artificial intelligence is transforming industries and what businesses need to
+                            know to stay competitive in the AI-driven economy.</p>
+                        <a href="/blogs/ai/" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="/images/cloud.jpg" alt="Cloud Security">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar-alt"></i> May 28, 2023</span>
+                            <span><i class="far fa-comments"></i> 8 Comments</span>
+                        </div>
+                        <h3>Best Practices for Cloud Security in 2023</h3>
+                        <p>Learn essential strategies to protect your cloud infrastructure from emerging threats and
+                            vulnerabilities in an increasingly complex digital landscape.</p>
+                        <a href="/blogs/cloud-security/" class="blog-link">Read More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="/images/develepment.jpg" alt="Web Development">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar-alt"></i> April 12, 2023</span>
+                            <span><i class="far fa-comments"></i> 15 Comments</span>
+                        </div>
+                        <h3>Top Web Development Frameworks for 2023</h3>
+                        <p>Compare the most popular web development frameworks and choose the right one for your next
+                            project based on performance, scalability, and developer experience.</p>
+                        <a href="/blogs/web-frameworks/" class="blog-link">Read More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" style="padding-top: 100px;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <p>Have a project in mind or want to learn more about our services? Contact us today for a free
+                    consultation.</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Let's Talk About Your Project</h3>
+                    <p>We're here to help you navigate the digital landscape and find the perfect solution for your
+                        business
+                        needs.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Our Location</h4>
+                                <p>232, Farrukhnagar, Gurugram, 122506, (Haryana) India</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email Us</h4>
+                                <a href="mailto:ritplpro@gmail.com">ritplpro@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Call Us</h4>
+                                <a href="tel:+91-9999559624">+91-9999559624</a>
+                                <br>
+                                <a href="tel:+91-9996455043">+91-9996455043</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item whatsapp-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Message on WhatsApp <span class="whatsapp-badge">Fast Response</span></h4>
+                                <a href="https://wa.me/919999559624?text=Hello!%20👋%20I%20am%20reaching%20out%20through%20your%20website%20ritplpro."
+                                    target="_blank">
+                                    +91-9999559624 <i class="fab fa-whatsapp" style="margin-left: 5px;"></i>
+                                </a>
+                                <br>
+                                <a href="https://wa.me/919996455043?text=Hello!%20👋%20I%20am%20reaching%20out%20through%20your%20website%20ritplpro."
+                                    target="_blank">
+                                    +91-9996455043 <i class="fab fa-whatsapp" style="margin-left: 5px;"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-note">
+                        <i class="fas fa-info-circle"></i>
+                        Fill out the form and we'll get back to you within 24 hours.
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <div id="formStatus" class="status-message"></div>
+
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="John Doe"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email *</label>
+                            <input type="email" id="email" name="email" class="form-control"
+                                placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" name="subject" class="form-control"
+                                placeholder="Project Inquiry" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" class="form-control"
+                                placeholder="Tell us about your project..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="submitBtn">Send Message <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <a href="/" class="logo">
+                        <img src="/images/ritplpro.png" alt="RITPLPRO" width="90" height="80">
+                    </a>
+                    <p>Innovative technology solutions to transform your business and drive growth in the digital age.
+                        We deliver excellence through cutting-edge technology.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="/"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="/about/"><i class="fas fa-chevron-right"></i> About</a></li>
+                        <li><a href="/services/"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="/blogs/"><i class="fas fa-chevron-right"></i> Blogs</a></li>
+                        <li><a href="/plans/"><i class="fas fa-chevron-right"></i> Plans</a></li>
+                        <li><a href="/policy/"><i class="fas fa-chevron-right"></i> Policy</a>
+                        </li>
+                        <li><a href="/contact/"><i class="fas fa-chevron-right"></i> Contact</a></li>
+
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="/services/web-development/"><i class="fas fa-chevron-right"></i> Web
+                                Development</a></li>
+                        <li><a href="/services/mobile-app-developement/"><i class="fas fa-chevron-right"></i> Mobile
+                                App Development</a>
+                        </li>
+                        <li><a href="/services/backend-development/"><i class="fas fa-chevron-right"></i> Backend
+                                Development</a></li>
+                        <li><a href="/services/responsive-design/"><i class="fas fa-chevron-right"></i> Responsive
+                                Design</a>
+                        </li>
+                        <li><a href="/services/uiux-design/"><i class="fas fa-chevron-right"></i> UI/UX Design</a></li>
+                        <li><a href="/services/data-analytics/"><i class="fas fa-chevron-right"></i> Data Analytics</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to our newsletter to get the latest updates, tech news, and exclusive offers.</p>
+                    <form class="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 <span class="" style="color: var(--primary);">ritplpro.</span> All Rights Reserved. |
+                    Designed with <i class="fas fa-heart" style="color: var(--accent);"></i> by <span class=""
+                        style="color: var(--primary);">ritplpro</span> Team</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Color Picker -->
+    <div class="color-picker-container">
+        <button class="color-picker-btn" id="colorPickerBtn">
+            <i class="fas fa-palette"></i>
+        </button>
+        <div class="color-picker-panel" id="colorPickerPanel">
+            <div class="color-picker-title">Choose Theme Color</div>
+            <div class="color-options">
+                <div class="color-option" style="background-color: #128C7E;" data-color="#128C7E"></div>
+                <div class="color-option" style="background-color: #3F51B5;" data-color="#3F51B5"></div>
+                <div class="color-option" style="background-color: #9C27B0;" data-color="#9C27B0"></div>
+                <div class="color-option" style="background-color: #E91E63;" data-color="#E91E63"></div>
+                <div class="color-option" style="background-color: #F44336;" data-color="#F44336"></div>
+                <div class="color-option" style="background-color: #FF5722;" data-color="#FF5722"></div>
+                <div class="color-option" style="background-color: #FF9800;" data-color="#FF9800"></div>
+                <div class="color-option" style="background-color: #4CAF50;" data-color="#4CAF50"></div>
+            </div>
+            <div class="custom-color-input">
+                <label for="customColor">Custom Color:</label>
+                <input type="color" id="customColor" value="#128C7E">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3.2.0/dist/email.min.js"></script>
+</body>
+
+</html>
